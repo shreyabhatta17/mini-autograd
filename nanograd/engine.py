@@ -94,3 +94,9 @@ class Value:
 
     def __truediv__(self, other):
         return self * other ** -1
+
+    def __rsub__(self, other):      # other - self
+        return other + (-self)
+
+    def __rtruediv__(self, other):  # other / self
+        return other * self ** -1
